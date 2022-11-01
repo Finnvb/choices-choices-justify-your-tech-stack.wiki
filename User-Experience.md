@@ -1,4 +1,4 @@
-Het is belangrijk dat de applicatie lightweight genoeg is omdat de eindgebruikers mensen uit Nigeria zijn waar de gemiddelde internetsnelheid niet hoog is.
+Het is belangrijk dat de applicatie lightweight genoeg is omdat de eindgebruikers mensen uit Nigeria zijn waar de gemiddelde internetsnelheid niet heel snel is.
 
 ## Performance
 

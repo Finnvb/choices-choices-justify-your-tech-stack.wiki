@@ -3,6 +3,7 @@ Het is belangrijk dat de applicatie lightweight genoeg is omdat de eindgebruiker
 ## Performance
 
 Ik heb een Lighthouse check gedaan op de website gebouwd met Sveltekit(links) en die gebouwd met React(rechts). Zoals je hieronder ziet heeft die van Sveltekit een hogere performance score. Dit komt mede door de lage bundle size van Sveltekit en omdat Sveltekit gebruik maakt van `Vite`. Vite is een dev server dat zorgt voor snellere laadtijden van pagina naar pagina. Wanneer je de website voor de eerste keer bezoekt wordt alles ingeladen en vervolgens worden de pagina's met `ssr` geladen. Standaard React heeft dit niet. Als je met met React ssr wilt, kun je het beste Next.js gebruiken. 
+
 <img src="https://user-images.githubusercontent.com/26089533/199307740-08e6591d-215e-4dc5-a124-4292361f7b10.png" width="400px"/>
 <img src="https://user-images.githubusercontent.com/26089533/199308797-d3037b23-a629-49ea-b829-63ee77b6699a.png" width="400px"/>
 

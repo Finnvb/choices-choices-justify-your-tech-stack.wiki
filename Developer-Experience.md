@@ -1,3 +1,5 @@
 ## React
 
-Ik heb besloten om met React te gaan werken deze sprint. React is al jaren de populairste en meestgebruikte frontend framework. het werd ontwikkeld door Meta en is uitgebracht in 2013. Ik wilde graag 
+Ik heb besloten om met React te gaan werken deze sprint. React is al jaren de populairste en meestgebruikte frontend framework. het werd ontwikkeld door Meta en is uitgebracht in 2013. Ik wilde graag een framework leren waar werkgevers vaak naar ervaring om vragen zoals React. In de vorige sprint heb ik dezelfde user story gebouwd met Sveltekit.
+
+Zowel React als Sveltekit zijn component-based. Een component is een stukje code dat je schrijft voor een button of een navbar die je dan kunt hergebruiken op meerdere pagina's. Dit maakt het bouwen van een user interface gemakkelijk en snel. React maakt gebruik van JSX (JavaScript XML). Dit is HTML-achtige code syntax dat wordt verwerkt naar JavaScript. 

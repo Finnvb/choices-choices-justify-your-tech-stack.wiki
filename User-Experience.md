@@ -7,3 +7,6 @@ Ik heb een Lighthouse check gedaan op de website gebouwd met Sveltekit(links) en
 <img src="https://user-images.githubusercontent.com/26089533/199308797-d3037b23-a629-49ea-b829-63ee77b6699a.png" width="400px"/>
 
 
+## Conclusie
+
+Mijn conclusie is dat voor dit project Sveltekit samen met Prismic.io de beste tech-stack is voor deze doelgroep. React kun je beter gebruiken bij grotere complexe projecten waar de gebruikers een krachtigere laptop hebben en beschikken over een snelle internetverbinding.

@@ -11,7 +11,8 @@ Ik heb een Lighthouse check gedaan op de website gebouwd met Sveltekit (links) e
 
 De accessibility score van Lighthouse voor beide projecten geeft 100 aan. Je kunt nog meer aandacht besteden aan accessibility door bijvoorbeeld de A11y checklist te doorlopen. 
 
-![afbeelding](https://user-images.githubusercontent.com/26089533/199319625-bd0903fb-02a6-42d8-b6f8-aa334654d259.png)
+<img src="https://user-images.githubusercontent.com/26089533/199319625-bd0903fb-02a6-42d8-b6f8-aa334654d259.png" width="350px"/>
+
 
 
 

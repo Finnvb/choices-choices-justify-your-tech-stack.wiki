@@ -18,4 +18,4 @@ De accessibility score van Lighthouse voor beide projecten geeft 100 aan. Je kun
 
 ## Conclusie
 
-Mijn conclusie is dat voor dit project Sveltekit samen met Prismic.io de beste tech-stack is voor deze doelgroep. React kun je beter gebruiken bij grotere complexe projecten waar de gebruikers een krachtigere laptop hebben en beschikken over een snelle internetverbinding.
+Mijn conclusie is dat voor dit project Sveltekit samen met Prismic.io de beste tech-stack is voor het doelgroep van dit project. React kun je beter gebruiken bij grotere, complexe projecten waar de gebruikers een krachtige laptop hebben en beschikken over een snelle internetverbinding.
